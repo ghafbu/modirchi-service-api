@@ -1,2 +1,1 @@
-# modirchi-academy
-مدیرچی - نسخه آموزشگاهی
+# modirchi-api
